@@ -1,0 +1,18 @@
+@use "../presets/" as *;
+@use "../mixins/" as *;
+
+.video {
+  padding-top: 0;
+  padding-bottom: 90px;
+
+  background-color: $color-gray;
+
+  &__iframe {
+    width: 100%;
+    height: auto;
+
+    border: 0;
+
+    aspect-ratio: 16 / 9;
+  }
+}

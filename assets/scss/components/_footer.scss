@@ -1,0 +1,21 @@
+@use "../presets/" as *;
+@use "../mixins/" as *;
+
+.footer {
+  padding-top: 45px;
+  padding-bottom: 45px;
+
+  color: $color-white;
+  background-color: $color-primary;
+
+  &__title {
+    margin-bottom: 6px;
+
+    font-size: 1.3125rem; /* 21px */
+    font-weight: 500;
+  }
+
+  &__description {
+    font-size: 0.875rem; /* 13px */
+  }
+}

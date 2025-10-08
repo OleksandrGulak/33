@@ -1,0 +1,40 @@
+@use "../presets/" as *;
+@use "../mixins/" as *;
+
+.experience {
+  padding-top: 100px;
+  padding-bottom: 90px;
+
+  color: $color-white;
+  background-color: $color-primary;
+
+  &__container {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: $gap-big;
+    @include lg-min() {
+      justify-content: space-between;
+    }
+    @include lg() {
+      justify-content: space-evenly;
+    }
+  }
+
+  &__item {
+    display: flex;
+
+    gap: $gap;
+
+    &-image {
+      order: -1;
+    }
+
+    &-number {
+      margin-top: -5px;
+
+      font-size: 1.3125rem; /*21px*/
+      font-weight: 500;
+    }
+  }
+}

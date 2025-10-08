@@ -1,0 +1,11 @@
+@use "../presets/" as *;
+@use "../mixins/" as *;
+
+.process {
+  padding-top: 97px;
+  padding-bottom: 45px;
+
+  background-color: $color-gray;
+
+  @include section();
+}
