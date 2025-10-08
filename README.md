@@ -15,14 +15,17 @@
 ## Структура проєкту
 
 ```
-assets/
-  scss/
-    style.scss
-  css/
-gulpfile.js
-package.json
-.gitignore
-index.html
+├── assets/
+│   ├── css/              # Згенеровані CSS-файли
+│   ├── scss/             # Вихідні SCSS-файли
+│   │   └── style.scss
+│   └── js/               # Вихідні JavaScript-файли (за потреби)
+├── .csscomb.json         # Конфігурація для CSSComb (опціонально)
+├── gulpfile.js           # Конфігураційний файл Gulp
+├── index.html            # Головна HTML-сторінка
+├── package.json          # Файл залежностей npm
+├── .gitignore            # Файл ігнорування для Git
+├── README.md             # Інструкція та опис проєкту
 ```
 
 ## Інструкція зі збірки та запуску
